@@ -1,9 +1,6 @@
 # Base URI: http://54.180.65.91
 > 개발자: 신윤재, 허정민, 김채린
 
-### API 엑셀 문서 링크
-https://docs.google.com/spreadsheets/d/1dkkGCUT95XXA-VDpYoB3JsbQR1K1N4Czx4ehUgQsHGE/edit#gid=0
-
 \
 []()
 **로그인 화면**
@@ -72,5 +69,10 @@ https://docs.google.com/spreadsheets/d/1dkkGCUT95XXA-VDpYoB3JsbQR1K1N4Czx4ehUgQs
 |__ 문의 답변하기 (optional)
 |__ 상담 챗봇 (optional)
 ```
+
+
+
+#### API 엑셀 문서 링크
+https://docs.google.com/spreadsheets/d/1dkkGCUT95XXA-VDpYoB3JsbQR1K1N4Czx4ehUgQsHGE/edit#gid=0
 
 
