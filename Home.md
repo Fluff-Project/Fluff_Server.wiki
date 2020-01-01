@@ -12,7 +12,7 @@
 ```
 \
 []()
-**취향 조사**
+**[취향 조사](https://github.com/Fluff-Project/Fluff_Server/wiki/%EC%B7%A8%ED%96%A5%EC%A1%B0%EC%82%AC)**
 ```
 |__ 취향 조사하기
 |__ 조사 결과 DB반영
@@ -27,7 +27,7 @@
 ```
 \
 []()
-**경매**
+**[경매](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B2%BD%EB%A7%A4)**
 ```
 |__ 경매 등록 (인가 후 등록됨)
 |__ 경매 상품 인가
@@ -37,7 +37,7 @@
 
 \
 []()
-**상품**
+**[상품](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B2%BD%EB%A7%A4)**
 ```
 |__ 상품 썸네일 조회
 |__ 상품 상세 페이지 조회
@@ -49,7 +49,7 @@
 ```
 \
 []()
-**구매자**
+**[구매자](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B5%AC%EB%A7%A4%EC%9E%90)**
 ```
 |__ 상품 구매 (결제)
 |__ 팔로우/언팔로우
@@ -59,7 +59,7 @@
 ```
 \
 []()
-**관리**
+**[관리](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B4%80%EB%A6%AC)**
 ```
 |__ 상품 등록
 |__ 상품 수정
@@ -67,7 +67,7 @@
 ```
 \
 []()
-**장바구니**
+**[장바구니](https://github.com/Fluff-Project/Fluff_Server/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88)**
 ```
 |__ 장바구니 담기
 |__ 장바구니 수량 확인
@@ -76,14 +76,14 @@
 ```
 \
 []()
-**관리**
+**[관리](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B4%80%EB%A6%AC)**
 ```
 |__ 주문 리스트
 |__ 주문 결과 확인
 ```
 
 []()
-**매거진**
+**[매거진](https://github.com/Fluff-Project/Fluff_Server/wiki/%EB%A7%A4%EA%B1%B0%EC%A7%84)**
 ```
 |__ 매거진 보기
 ```
