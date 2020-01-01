@@ -9,6 +9,7 @@
 |__ 로컬 이메일 인증
 |__ 로컬 로그인
 |__ 소셜 회원가입 / 로그인 (optional)
+[test](https://github.com/Fluff-Project/Fluff_Server/wiki/%EC%A3%BC%EB%AC%B8%EC%A1%B0%ED%9A%8C(order))
 ```
 \
 []()
