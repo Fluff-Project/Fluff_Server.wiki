@@ -23,7 +23,8 @@
 **[추천 알고리즘](https://github.com/Fluff-Project/Fluff_Server/wiki/%EC%B6%94%EC%B2%9C-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)**
 ```
 |__ 스타일 조사 결과를 DB에 넣기
-|__ 좋아하는 seller에 따른 추천 (optional)
+|__ 유저 취향에 따른 추천 상품 조
+|__ 유저가 좋아할만한 판매자 리스트 조회
 ```
 \
 []()
