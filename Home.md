@@ -38,7 +38,7 @@
 
 \
 []()
-**[상품](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B2%BD%EB%A7%A4)**
+**[상품](https://github.com/Fluff-Project/Fluff_Server/wiki/%EC%83%81%ED%92%88)**
 ```
 |__ 카테고리 별 상품 리스트
 |__ 최신 상품 리스트
