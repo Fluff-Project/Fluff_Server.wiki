@@ -10,7 +10,7 @@
 주문 리스트를 넘겨줄 때 배열로 넘기기
 ```
 {
- 	"orderList": ["5e0ce583e055d50011a1d64f","5e0ce3f0e055d50011a1d64e"]
+ 	"orderList": ["5e0ce3f0e055d50011a1d64e","5e0ce583e055d50011a1d64f"]
 }
 ```
 **Response**
@@ -23,19 +23,25 @@
         "success": true,
         "data": [
             {
-                "_id": "5e0ee4948fbe7fef980d9dc9"
+                "img": [
+                    "https://fluff-s3.s3.ap-northeast-2.amazonaws.com/1577903085757.jpg",
+                    "https://fluff-s3.s3.ap-northeast-2.amazonaws.com/1577903086627.jpg",
+                    "https://fluff-s3.s3.ap-northeast-2.amazonaws.com/1577903086925.jpg"
+                ],
+                "price": 22000,
+                "_id": "5e0ce3f0e055d50011a1d64e",
+                "goodsName": "꽃자수 가디건",
+                "sellerName": "자일동생신일"
             },
             {
-                "_id": "5e0ee69915cedeefabcddbef"
-            },
-            {
-                "_id": "5e0ee6e4d3e985efba80394d"
-            },
-            {
-                "_id": "5e0f151ac2c070f27adbbf2a"
-            },
-            {
-                "_id": "5e0fc18ed254a20a625a4ec2"
+                "img": [
+                    "https://fluff-s3.s3.ap-northeast-2.amazonaws.com/1577903488469.jpg",
+                    "https://fluff-s3.s3.ap-northeast-2.amazonaws.com/1577903489547.jpg"
+                ],
+                "price": 43000,
+                "_id": "5e0ce583e055d50011a1d64f",
+                "goodsName": "닥스 스퀘어 백",
+                "sellerName": "12345연서"
             }
         ]
     }
