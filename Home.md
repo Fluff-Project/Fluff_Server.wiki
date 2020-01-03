@@ -32,6 +32,7 @@
 []()
 **[경매](https://github.com/Fluff-Project/Fluff_Server/wiki/%EA%B2%BD%EB%A7%A4)**
 ```
+|__ 경매 상품 리스트 조회
 |__ 경매 등록 (인가 후 등록됨)
 |__ 경매 상품 인가
 |__ 입찰
